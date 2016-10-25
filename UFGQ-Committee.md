@@ -3,7 +3,7 @@ The Committee consists of the most senior members of the group who meet monthly 
 The current Committee Members are:
 
 * Fleet Admiral Lucine Dax-UFGQ Commander
-2 Fleet Admiral Charlie Duffield-UFGQ Operations Oversight
-3 Fleet Admiral Data Spectre
-4 Fleet Admiral Falcon Taurus-UFGQ Academy Commandant
-5 Vice Admiral Kent Bellic-UFGQ Security Oversight
+* Fleet Admiral Charlie Duffield-UFGQ Operations Oversight
+* Fleet Admiral Data Spectre
+* Fleet Admiral Falcon Taurus-UFGQ Academy Commandant
+* Vice Admiral Kent Bellic-UFGQ Security Oversight
