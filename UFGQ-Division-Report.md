@@ -1,4 +1,4 @@
-## UFGQ Division Reports
+UFGQ Division Reports
 
 Reports from each Division
 
