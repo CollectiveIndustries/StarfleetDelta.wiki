@@ -1,44 +1,35 @@
 Form Format:
 
-PCS Orders
---------------------------------------
-United Federations of Planets, Gamma Quadrant Operations
-Personnel Department
+*PCS Orders
 
-Name:
+-United Federations of Planets, Gamma Quadrant Operations
 
+*Personnel Department
 
-Rank:
+*Name:
 
+*Rank:
 
-Current HQ Division/Ship:
+*Current HQ Division/Ship:
 
+*New HQ Division/Ship:
 
-New HQ Division/Ship:
+*You are assigned to the position of:
 
+*This position becomes effective on this date:
 
-You are assigned to the position of:
+*Please report to your new duty station and commander to take charge of the duties related to this position.
 
+*In Service of United Federations of Planets, Gamma Quadrant.
 
-This position becomes effective on this date:
+*Date:
 
+*Authorized Signature:
 
-Please report to your new duty station and commander to take charge of the duties related to this position.
+*Title:
 
+*======== [ OFFICIAL USE ONLY ] ========
 
-In Service of United Federations of Planets, Gamma Quadrant.
+*Processed by UFGQ Personnel Department on:
 
-
-Date:
-
-
-Authorized Signature:
-
-Title:
-
-======== [ OFFICIAL USE ONLY ] ========
-
-Processed by UFGQ Personnel Department on:
-
-
-UFGQ Personnel Department Authorized Signature:  
+*UFGQ Personnel Department Authorized Signature:  
