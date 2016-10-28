@@ -53,3 +53,52 @@ IF DENIED
 
 
 5. Keep the completed denied form in the correct sub-forum.
+
+
+Form Format
+-----------
+
+UFGQ Transfer Request v160817
+
+Stardate:
+
+
+Name:
+
+
+Current HQ/Starship Department:
+
+
+Requested HQ/Starship Department:
+
+
+Reason for Transfer:
+
+
+
+
+Signature:
+
+
+======== OFFICIAL USE ONLY ========
+
+Current Division Head Notified on Stardate:
+
+
+Current Division Head Signature:
+
+Stardate:
+
+
+Requested Division Head Notified on Stardate:
+
+
+Requested Division Head Signature:
+
+Stardate:
+
+
+Operations Approved on Stardate:
+
+
+Operations Signature:  
