@@ -1,12 +1,14 @@
-Below is a list of each division currently in and a list of the personnel
+Below is a list of each division currently in UFGQ and a list of the personnel
 
 ## Command ##
-* **Fleet Admiral** Lucine Dax *Commander*
-* **Fleet Admiral** Charlie Duffield *Operations Oversight*
-* **Fleet Admiral** Data Spectre *Committee*
-* **Fleet Admiral** Falcon Taurus *Academy Commandant*
-* **Vice Admiral** Kent Bellic *Committee/Security Oversight*
-* **Lieutenant** Kokiko Izayame *Chief of Staff*
+Rank  | Name | Title
+----- | ---- | -------------
+* **Fleet Admiral** | Lucine Dax | *Commander*
+* **Fleet Admiral** |  Charlie Duffield | *Operations Oversight*
+* **Fleet Admiral** | Data Spectre | *Committee*
+* **Fleet Admiral** | Falcon Taurus | *Academy Commandant*
+* **Vice Admiral** | Kent Bellic | *Committee/Security Oversight*
+* **Lieutenant** | Kokiko Izayame | *Chief of Staff*
 
 ## Diplomacy ##
 * **Commodore** James Stark *Chief Diplomat*
@@ -16,7 +18,7 @@ Below is a list of each division currently in and a list of the personnel
 ## Engineering ##
 * **Captain** Morketh Sorex *IT Specialist*
 * **Commander** Kodos MacArthur *Engineering Chief*
-* **Commander** Evo Torrance-*Engineer*
+* **Commander** Evo Torrance *Engineer*
 
 ## Medical ##
 * **Cadet 1st** Raven Nightwind *Acting Chief Medical Officer*
