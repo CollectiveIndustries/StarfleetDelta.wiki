@@ -46,5 +46,6 @@ Operations Sector Chief Signature:
 Stardate:
 
 Operations Oversight Signature:
+
 ==============
 Please hand in all Division Reports to the UFGQ Personnel Department in UFGQ Operations, where they'll be compiled and compressed and sent to the UFGQ Operations Oversight for review.
