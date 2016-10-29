@@ -4,9 +4,9 @@ Below is a list of each division currently in UFGQ and a list of the personnel
 Rank  | Name | Title
 ----- | ---- | -------------
 **Fleet Admiral** | Lucine Dax | *Commander*
-**Fleet Admiral** |  Charlie Duffield | *Operations Oversight*
+**Fleet Admiral** |  Charlie Duffield | *Committee*
 **Fleet Admiral** | Data Spectre | *Committee*
-**Fleet Admiral** | Falcon Taurus | *Academy Commandant*
+**Fleet Admiral** | Falcon Taurus | *Comittee*
 **Vice Admiral** | Kent Bellic | *Committee/Security Oversight*
 **Commander** | Evo Torrance | *Executive Assistant to The Commander-in-Chief*
 **Lieutenant** | Kokiko Izayame | *Chief of Staff*
