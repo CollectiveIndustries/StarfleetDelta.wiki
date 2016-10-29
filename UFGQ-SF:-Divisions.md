@@ -1,4 +1,7 @@
-Below is a list of each division currently in UFGQ and a list of the personnel
+## Academy ##
+Rank  | Name | Title
+----- | ---- | -------------
+**Commander** | Renari Mitsuki | *Commandant*
 
 ## Command ##
 Rank  | Name | Title
@@ -27,7 +30,7 @@ Rank  | Name | Title
 ## Medical ##
 Rank  | Name | Title
 ----- | ---- | -------------
-**Cadet 1st** | Raven Nightwind | *Acting Chief Medical Officer*
+**Lieutenant** | Raven Nightwind | *Chief Medical Officer*
 
 ## Operations ##
 Rank  | Name | Title
@@ -39,11 +42,10 @@ Rank  | Name | Title
 ## Science ##
 Rank  | Name | Title
 ----- | ---- | -------------
-**Ensign** | SilverFox Follet | *Science Chief*
-**Cadet 4th** | Rasan | *Science Cadet*
+**Lieutenant Junior Grade** | SilverFox Follet | *Science Chief*
 
 ## Security ##
 Rank  | Name | Title
 ----- | ---- | -------------
-**Ensign** | Jayster Shinn | *Security Chief*
+**Lieutenant Junior Grade** | Jayster Shinn | *Security Chief*
 
