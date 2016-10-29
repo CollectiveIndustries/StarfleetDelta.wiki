@@ -34,6 +34,7 @@ Rank  | Name | Title
 ----- | ---- | -------------
 **Commander** | Ramius Easterwood | *Sector Vice-Chief*
 **Lieutenant** | Kokiko Izayame | *Sector Chief*
+**Lieutenant** | Dyv3ke | *Operations*
 
 ## Science ##
 Rank  | Name | Title
