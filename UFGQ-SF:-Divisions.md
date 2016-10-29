@@ -8,21 +8,21 @@ Rank  | Name | Title
 **Fleet Admiral** | Data Spectre | *Committee*
 **Fleet Admiral** | Falcon Taurus | *Academy Commandant*
 **Vice Admiral** | Kent Bellic | *Committee/Security Oversight*
+**Commander** | Evo Torrance | *Executive Assistant to The Commander-in-Chief*
 **Lieutenant** | Kokiko Izayame | *Chief of Staff*
 
 ## Diplomacy ##
 Rank  | Name | Title
 ----- | ---- | -------------
 **Commodore** | James Stark | *Chief Diplomat*
-**Lieutenant** | AdmiralAstrocat2016 *| Vice Chief Diplomat*
-**Cadet 1st** | Chibi Sorex | *Diplomat*
+**Lieutenant** | AdmiralAstrocat2016 | *Vice Chief Diplomat*
+**Ensign** | Chibi Sorex | *Diplomat*
 
 ## Engineering ##
 Rank  | Name | Title
 ----- | ---- | -------------
+**Captain** | Kodos MacArthur | *Engineering Chief*
 **Captain** | Morketh Sorex | *IT Specialist*
-**Commander** | Kodos MacArthur | *Engineering Chief*
-**Commander** | Evo Torrance | *Engineer*
 
 ## Medical ##
 Rank  | Name | Title
