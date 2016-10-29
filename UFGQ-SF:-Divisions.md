@@ -6,10 +6,10 @@ Rank  | Name | Title
 ## Command ##
 Rank  | Name | Title
 ----- | ---- | -------------
-**Fleet Admiral** | Lucine Dax | *Commander*
-**Fleet Admiral** |  Charlie Duffield | *Committee*
+**Fleet Admiral** | Lucine Dax | *Commander in Chief*
+**Fleet Admiral** |  Charlie Duffield | *Committee/Operations*
 **Fleet Admiral** | Data Spectre | *Committee*
-**Fleet Admiral** | Falcon Taurus | *Comittee*
+**Fleet Admiral** | Falcon Taurus | *Committee/Academy*
 **Vice Admiral** | Kent Bellic | *Committee/Security Oversight*
 **Commander** | Evo Torrance | *Executive Assistant to The Commander-in-Chief*
 **Lieutenant** | Kokiko Izayame | *Chief of Staff*
