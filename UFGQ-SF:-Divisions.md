@@ -24,7 +24,7 @@ Rank  | Name | Title
 ## Engineering ##
 Rank  | Name | Title
 ----- | ---- | -------------
-**Captain** | Kodos MacArthur | *Engineering Chief*
+**Captain** | Kodos Macarthur | *Engineering Chief*
 **Captain** | Morketh Sorex | *IT Specialist*
 
 ## Medical ##
