@@ -14,6 +14,7 @@
 |161107|Upload - Image - Door Texture|-|L$10|L$100|
 |161108|Donation - Ant Demonia|L$500|-|L$600|
 |161108|Donation - Evo Torrance|L$1,000|-|L$1,600|
+|161108|Purchase - [Bowling Lane](https://marketplace.secondlife.com/p/bowling-alley-2851-bowling-lane-game/1913765)|-|L$720|L$880|
 
 #Project Needs
 |Name|Corresponding Project|Priority #|
