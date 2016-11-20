@@ -16,7 +16,7 @@
 |161108|Donation - Evo Torrance|L$1,000|-|L$1,600|
 |161108|Purchase - [Bowling Lane](https://marketplace.secondlife.com/p/bowling-alley-2851-bowling-lane-game/1913765)|-|L$720|L$880|
 |161108|Upload - Image - UFGQ Banner|-|L$10|L$870|
-|161120|Donation - Raven McQuiston|L$30|-|L$890|
+|161120|Donation - Raven McQuiston|L$30|-|L$900|
 
 #Project Needs
 |Name|Corresponding Project|Priority #|
