@@ -1,4 +1,4 @@
-Below is a list of each division currently in UFGQ and a list of the personnel
+Below is a list of each division currently in Starfleet Delta and a list of the personnel
 
 ## Command ##
 Rank  | Name | Title

@@ -31,6 +31,6 @@ Form Format:
 
 *======== [ OFFICIAL USE ONLY ] ========
 
-*Processed by UFGQ Personnel Department on:
+*Processed by Starfleet Delta Personnel Department on:
 
-*UFGQ Personnel Department Authorized Signature:  
+*Starfleet Delta Personnel Department Authorized Signature:  

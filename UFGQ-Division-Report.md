@@ -1,4 +1,4 @@
-UFGQ Division Reports
+Starfleet Delta Division Reports
 ---------------------
 Reports from each Division
 
@@ -48,4 +48,4 @@ Stardate:
 Operations Oversight Signature:
 
 ==============
-Please hand in all Division Reports to the UFGQ Personnel Department in UFGQ Operations, where they'll be compiled and compressed and sent to the UFGQ Operations Oversight for review.
+Please hand in all Division Reports to the Starfleet Delta Personnel Department in Starfleet Delta Operations, where they'll be compiled and compressed and sent to the Starfleet Delta Operations Oversight for review.

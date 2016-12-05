@@ -1,4 +1,4 @@
-UFGQ Transfer Request Procedures
+Starfleet Delta Transfer Request Procedures
 --------------------------------
 
 Read the following Procedures for the Transfer Form before filling it out:
@@ -20,10 +20,10 @@ IF APPROVED
 3. When you receive a copy of the Transfer Request with BOTH Division Head or Ship Captain's signatures, continue with the procedure. 
 
 
-4. Fill in the UFGQ Personnel Department field on the transfer request form in the link below. 
+4. Fill in the Starfleet Delta Personnel Department field on the transfer request form in the link below. 
 
 
-5. Copy and paste the transfer request notecard into the UFGQ Personnel Memos Forum at: 
+5. Copy and paste the transfer request notecard into the Starfleet Delta Personnel Memos Forum at: 
 
 
 6. Update the member's Service Jacket 
@@ -33,7 +33,7 @@ IF APPROVED
 7. Notify the Division Head and/or Ships Captain that the Transfer has been processed by leaving them an IM to contact the member within 48 hours. 
 
 
-8. Notify the member that the transfer has been processed by contact via IM to tell them to report to their new Division Head/Ships Captain within 48 hours. If they do not hear back in the specified amount of time, they are to contact the UFGQ Personnel Division who processed their request.
+8. Notify the member that the transfer has been processed by contact via IM to tell them to report to their new Division Head/Ships Captain within 48 hours. If they do not hear back in the specified amount of time, they are to contact the Starfleet Delta Personnel Division who processed their request.
 
 
 9. Move the completed form into the correct sub-forum.
@@ -58,7 +58,7 @@ IF DENIED
 Form Format
 -----------
 
-UFGQ Transfer Request v160817
+Starfleet Delta Transfer Request v160817
 
 Stardate:
 

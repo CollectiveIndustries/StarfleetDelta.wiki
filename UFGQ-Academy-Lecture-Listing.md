@@ -1,8 +1,8 @@
 Basic Academy (ACD)
 ---------------------------
-* 100 - Intro to UFGQ
+* 100 - Intro to Starfleet Delta
 * 101 - Regulations & Protocols
-* 102 - History of UFGQ
+* 102 - History of Starfleet Delta
 * The Gamma Quadrant
 * 104 - Bridge Stations Overview
 
@@ -10,7 +10,7 @@ Basic Academy (ACD)
 
 College of Academy (ACM)
 ---------------------------
-* 100 - Intro to UFGQ Academy
+* 100 - Intro to Starfleet Delta Academy
 * 101 - Instructor Training
 * 102 - Ships named Enterprise/Pre-Federation
 * 103 - Civillian Etiquette Course
@@ -18,13 +18,13 @@ College of Academy (ACM)
 
 College of Command (CMD)
 ---------------------------
-100 - Intro to UFGQ Leadership
+100 - Intro to Starfleet Delta Leadership
 101 - Intro to Interpersonal Communications
 
 
 College of Diplomacy (COD)
 ---------------------------
-* 100 - Intro to UFGQ Diplomacy
+* 100 - Intro to Starfleet Delta Diplomacy
 * 101 - Intro to Bajor
 * 102 - Intro to Caitians
 * 103 - Intro to Ferengi
@@ -40,7 +40,7 @@ College of Diplomacy (COD)
 
 College of Engineering (COE)
 ---------------------------
-* 100 - Intro to UFGQ Engineering
+* 100 - Intro to Starfleet Delta Engineering
 * 101 - History and Science of Warp Drive
 * 102 - The Impulse Drive System
 * 103 - Warp Drive Basics
@@ -52,13 +52,13 @@ College of Law (JAG)
 * 101 - Intro to Inspector General (IG)
 * 102 - The Prime Directive
 * 201 - The Federation Charter
-* 202 - The UFGQ Charter
+* 202 - The Starfleet Delta Charter
 * 203 - General Orders
 
 
-College of UFGQ Medical (COM)
+College of Starfleet Delta Medical (COM)
 ---------------------------
-* 100 - Intro to UFGQ Medical
+* 100 - Intro to Starfleet Delta Medical
 * 101 - History of Nursing
 * 102 - Famous Doctors of Starfleet
 * 103 - Intro to Xenobiology
@@ -69,7 +69,7 @@ College of UFGQ Medical (COM)
 
 College of Operations (COO)
 ---------------------------
-* 100 - Intro to UFGQ Operations
+* 100 - Intro to Starfleet Delta Operations
 * 101 - Basic Flight
 * 102 - Intro to Flight Operations
 * 103 - Personal Shuttles Basic Training
@@ -87,7 +87,7 @@ College of Sciences (COS)
 
 College of Security (COSEC)
 ---------------------------
-* 100 - Intro to UFGQ Security
+* 100 - Intro to Starfleet Delta Security
 * 101 - Hazard Team Part 1 - History
 * 102 - Hazard Team Part 2 - Weapons
 * 103 - Hazard Team Part 3 - Alien Species

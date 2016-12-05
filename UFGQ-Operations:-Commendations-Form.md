@@ -16,10 +16,10 @@ Form Format:
 
 *Stardate:
 
-*UFGQ Officer you are award the commendation to:
+*Starfleet Delta Officer you are award the commendation to:
 
 *Describe the reason why for the commendation:
 
 *==============
 
-*Please hand in all Nominations to the UFGQ Personnel Department in UFGQ Operations, where they'll be compiled and compressed and sent to the UFGQ Ops Division Head.
+*Please hand in all Nominations to the Starfleet Delta Personnel Department in Starfleet Delta Operations, where they'll be compiled and compressed and sent to the Starfleet Delta Ops Division Head.

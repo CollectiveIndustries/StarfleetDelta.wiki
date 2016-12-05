@@ -1,4 +1,4 @@
-UFGQ Termination Procedure
+Starfleet Delta Termination Procedure
 --------------------------
 
 Read the following before filling out the Termination Form 
@@ -7,16 +7,16 @@ Read the following before filling out the Termination Form
 Processing Member Terminations 
 
 
-Upon receiving notice of a member termination, the Personnel Department in UFGQ Operations will use the following procedure: 
+Upon receiving notice of a member termination, the Personnel Department in Starfleet Delta Operations will use the following procedure: 
 
 
-1. Notify the Division Head that the member's access to the forum and group should be removed. Follow up on this until you receive confirmation that this step is complete. Contact the UFGQ Operations Divsion Head (Kokiko Izayame [Nevin Korobase]) if you do not receive confirmation within 48 hours.
+1. Notify the Division Head that the member's access to the forum and group should be removed. Follow up on this until you receive confirmation that this step is complete. Contact the Starfleet Delta Operations Divsion Head (Kokiko Izayame [Nevin Korobase]) if you do not receive confirmation within 48 hours.
 
 
 2. Notify the Divsion Head to remove the member from their HQ or Ship Department.
 
 
-3. Notify the UFGQ Operations Divsion Head (Kokiko Izayame [Nevin Korobase]) to file their Termination Form in the correct directory.
+3. Notify the Starfleet Delta Operations Divsion Head (Kokiko Izayame [Nevin Korobase]) to file their Termination Form in the correct directory.
 
 
 4. Create a Termination Report 
@@ -30,16 +30,16 @@ Put one notecard for each member leaving the Vanquish into the folder you create
 5. Send the folder with the termination notecards to each of the following Officers:
 
 
-UFGQ Commander in Chief (Lucine Dax [pntherpink1 resident])
-UFGQ Operations Oversight (CD Duffield [Charlie Duffield]
-UFGQ Operations/Chief of Staff Division Head (Kokiko Izayame [Nevin Korobase])
-UFGQ Operations Division Vice Head (Ramius Easterwood)
+Starfleet Delta Commander in Chief (Lucine Dax [pntherpink1 resident])
+Starfleet Delta Operations Oversight (CD Duffield [Charlie Duffield]
+Starfleet Delta Operations/Chief of Staff Division Head (Kokiko Izayame [Nevin Korobase])
+Starfleet Delta Operations Division Vice Head (Ramius Easterwood)
 
 
 Form Format
 ------------
 
-UFGQ Termination Request v160817 
+Starfleet Delta Termination Request v160817 
  
 Stardate:
 
@@ -69,7 +69,7 @@ Stardate:
 
 ===============================================
 ­­­­­­­­­­­­­­­­­­­­­­­­­­­­­­­­­­­­­             
-UFGQ Operations Approved on Stardate:
+Starfleet Delta Operations Approved on Stardate:
 
 
-UFGQ Operations Signature:
+Starfleet Delta Operations Signature:
