@@ -21,6 +21,7 @@
 |161120|Donation - Raven McQuiston|L$30|-|L$900|
 |161121|Donation - Kressler Constantine|L$2,000|-|L$2,900|
 |161204|Donation - Morketh Sorex|L$100|-|L$3,000|
+|161205|Officer Reimbursement - Lucine Dax|-|L$300|L$2,700|
 
 #Project Needs
 |Name|Corresponding Project|Priority #|
