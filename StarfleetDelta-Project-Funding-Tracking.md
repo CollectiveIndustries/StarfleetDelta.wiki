@@ -22,6 +22,7 @@
 |161121|Donation - Kressler Constantine|L$2,000|-|L$2,900|
 |161204|Donation - Morketh Sorex|L$100|-|L$3,000|
 |161205|Officer Reimbursement - Lucine Dax|-|L$300|L$2,700|
+|161212|Purchase - [Medical Scale](https://marketplace.secondlife.com/p/Medical-Weight-Scale-1LI-Mesh-Full-Permission/7601120)|-|L$350|L$2,350|
 
 #Project Needs
 |Name|Corresponding Project|Priority #|
