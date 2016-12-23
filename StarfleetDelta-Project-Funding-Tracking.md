@@ -25,6 +25,7 @@
 |161212|Purchase - [Medical Scale](https://marketplace.secondlife.com/p/Medical-Weight-Scale-1LI-Mesh-Full-Permission/7601120)|-|L$350|L$2,350|
 |161212|Purchase - [Medical Centrifuge](https://marketplace.secondlife.com/p/centrifuge-100-MESH-fullperm/8942063)|-|L$99|L$2,251|
 |161213|Purchase - [Speakers](https://marketplace.secondlife.com/p/Big-Speaker/3469346)|-|L$10|L$2,241|
+|161222|Tier Payment Assistance|-|L$1,800|L$441|
 
 #Project Needs
 |Name|Corresponding Project|Priority #|
