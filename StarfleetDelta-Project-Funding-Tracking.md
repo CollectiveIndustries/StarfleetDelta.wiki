@@ -1,7 +1,7 @@
 #Donator List
 |Donator Name|Total Donation Amount|
 |---|---|
-|Raven Nightwind|L$160|
+|Raven McQuiston|L$160|
 |Ant Demonia|L$500|
 |Evo Torrance|L$1,000|
 |Kressler Constantine|L$2,000|
