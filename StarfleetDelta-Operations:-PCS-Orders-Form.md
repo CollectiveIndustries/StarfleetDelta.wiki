@@ -2,7 +2,7 @@ Form Format:
 
 *PCS Orders
 
--United Federations of Planets, Gamma Quadrant Operations
+-Starfleet Delta Quadrant Operations
 
 *Personnel Department
 
