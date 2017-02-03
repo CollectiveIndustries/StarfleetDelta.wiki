@@ -35,3 +35,4 @@
 |---|---|---|
 |Mesh Viewscreen|New Academy System|1|
 |Mesh Light Fixture|New Academy System|1|
+|Mesh Computer Core|SID|N/A|
