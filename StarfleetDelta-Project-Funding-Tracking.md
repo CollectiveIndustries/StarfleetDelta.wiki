@@ -3,7 +3,7 @@
 |---|---|
 |Raven McQuiston|L$180|
 |Ant Demonia|L$500|
-|Evo Torrance|L$1,000|
+|Evo Torrance|L$6,000|
 |Kressler Constantine|L$2,000|
 |Morketh Sorex|L$100|
 |Lucine Dax|L$200|
@@ -31,6 +31,7 @@
 20170117|Purchase - [New Desks for Academy](https://marketplace.secondlife.com/p/UR-Ripley-Comms-Desk-full-perm-mesh/9158455)|-|L$499|L$-48|
 |20170122|Donation - Raven McQuiston|L$20|-|L$-28|
 |20170203|Donation - Lucine Dax|L$200|-|L$172|
+|20170203|Donation - Evo Torrance|L$5,000|-|L$5,172|
 
 #Project Needs
 |Name|Corresponding Project|Priority #|
