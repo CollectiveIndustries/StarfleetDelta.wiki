@@ -32,6 +32,7 @@
 |20170122|Donation - Raven McQuiston|L$20|-|L$-28|
 |20170203|Donation - Lucine Dax|L$200|-|L$172|
 |20170203|Donation - Evo Torrance|L$5,000|-|L$5,172|
+|20170216|Purchase - [New Chairs for Academy](https://marketplace.secondlife.com/p/1-Prim-Office-Chair-Mesh-CopyMod/4375888)|-|L$49|L$5,123|
 
 #Project Needs
 |Name|Corresponding Project|Priority #|
