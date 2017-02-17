@@ -33,6 +33,7 @@
 |20170203|Donation - Lucine Dax|L$200|-|L$172|
 |20170203|Donation - Evo Torrance|L$5,000|-|L$5,172|
 |20170216|Purchase - [New Chairs for Academy](https://marketplace.secondlife.com/p/1-Prim-Office-Chair-Mesh-CopyMod/4375888)|-|L$49|L$5,123|
+|20170217|Purchase - [New WC Tower](https://marketplace.secondlife.com/p/TOWER-MS-2-STOREOFFICE-AIO-System-MESHMATERIALS-Neurolab-Inc/5844692)|-|L$3,990|L$1,133|
 
 #Project Needs
 |Name|Corresponding Project|Priority #|
