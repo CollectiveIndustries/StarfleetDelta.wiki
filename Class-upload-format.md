@@ -16,3 +16,6 @@ Other keywords and tags you may use are:
 
 ```<LIGHTS_ON>``` - This tag will cause the Exams system to start pulling information from the database and will turn all the lights back on. Once the "reader" script hits the end of the file it will pass out the exams to each desk and allow the user to interact with the desk displays.
 
+### Exams Format
+
+d
