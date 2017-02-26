@@ -18,4 +18,12 @@ Other keywords and tags you may use are:
 
 ### Exams Format
 
-d
+```
+1. Question
+A:Answer A
+B:Answer B
+C:Answer C
+D:Correct Answer D
+D
+```
+Every question on the exam will need to be formatted using this template as the python scripts will crash with extra characters and out of place questions.
