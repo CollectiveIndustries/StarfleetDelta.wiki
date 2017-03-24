@@ -1,4 +1,5 @@
 #Donator List
+
 |Donator Name|Total Donation Amount|
 |---|---|
 |Raven McQuiston|L$180|
@@ -9,6 +10,7 @@
 |Lucine Dax|L$200|
 
 #Transaction Register
+
 |Date|Description|Deposit|Withdrawal|Current Funding|
 |---|---|---|---|---|
 |20161106|Donation - Raven McQuiston|L$20|-|L$20|
@@ -35,9 +37,12 @@
 |20170216|Purchase - [New Chairs for Academy](https://marketplace.secondlife.com/p/1-Prim-Office-Chair-Mesh-CopyMod/4375888)|-|L$49|L$5,123|
 |20170217|Purchase - [New WC Tower](https://marketplace.secondlife.com/p/TOWER-MS-2-STOREOFFICE-AIO-System-MESHMATERIALS-Neurolab-Inc/5844692)|-|L$3,990|L$1,133|
 |20170227|Purchase - [ATM](https://marketplace.secondlife.com/p/Cash-Machine-Mesh-Object-Full-Permission/5363182)|-|L$299|L$834|
+|20170323|Upload Fees|-|L$100|L$734|
+|20170323|Purchase - [Chairs](https://marketplace.secondlife.com/p/KRChair-build-kit-2/7415298)|-|L$150|L$584|
 
 
 #Project Needs
+
 |Name|Corresponding Project|Priority #|
 |---|---|---|
 |Mesh Viewscreen|New Academy System|1|
