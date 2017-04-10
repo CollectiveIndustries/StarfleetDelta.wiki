@@ -39,7 +39,7 @@
 |20170227|Purchase - [ATM](https://marketplace.secondlife.com/p/Cash-Machine-Mesh-Object-Full-Permission/5363182)|-|L$299|L$834|
 |20170323|Upload Fees|-|L$100|L$734|
 |20170323|Purchase - [Chairs](https://marketplace.secondlife.com/p/KRChair-build-kit-2/7415298)|-|L$150|L$584|
-
+|20170410|Upload Fees - Uniforms|-|L$570|L$14|
 
 #Project Needs
 
