@@ -1,4 +1,4 @@
-#Donator List
+# Donator List
 
 |Donator Name|Total Donation Amount|
 |---|---|
@@ -9,7 +9,7 @@
 |Morketh Sorex|L$100|
 |Lucine Dax|L$200|
 
-#Transaction Register
+# Transaction Register
 
 |Date|Description|Deposit|Withdrawal|Current Funding|
 |---|---|---|---|---|
